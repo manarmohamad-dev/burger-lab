@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Burger Lab | Premium Burger Restaurant</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav">
+      <a href="#" class="logo">Burger<span>Lab</span></a>
+
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#builder" class="nav-btn">Order Now</a>
+    </div>
+  </header>
+
+  <!-- Hero --><main>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="tag">Premium Burger Restaurant</span>
+        <h1>Crafted For Real Burger Lovers.</h1>
+        <p>
+          Juicy burgers, crispy fries and bold flavors made fresh every day
+          for an unforgettable food experience.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#menu" class="btn primary">View Menu</a>
+          <a href="#builder" class="btn secondary">Build Your Meal</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="./images/hero-burger.png" alt="Burger Lab premium cheeseburger">
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-card">
+          <h3>Fresh Ingredients</h3>
+          <p>Every burger is prepared using fresh ingredients and premium quality products.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Fast Delivery</h3>
+          <p>Quick preparation and fast delivery to keep your food hot and delicious.</p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Premium Taste</h3>
+          <p>Signature recipes and bold flavors crafted for true burger lovers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-image">
+        <img src="./images/about-burger.png" alt="Burger Lab Restaurant">
+      </div>
+
+      <div class="about-content">
+        <span class="section-tag">About Burger Lab</span>
+        <h2>Premium burgers crafted with passion.</h2>
+
+        <p>
+          At Burger Lab, we focus on quality ingredients, bold flavors and an
+          unforgettable dining experience. Every burger is freshly prepared to
+          deliver the perfect balance of taste and texture.
+        </p>
+
+        <p>
+          From juicy beef burgers to crispy chicken sandwiches and golden fries,
+          we serve food that keeps customers coming back for more.
+        </p>
+
+        <a href="#menu" class="btn primary">Explore Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Menu</span>
+        <h2>Customer Favorites</h2>
+        <p>Choose your favorite meal and order instantly.</p>
+      </div>
+
+      <div class="menu-grid">
+        <div class="menu-card" data-item-type="burger" data-item-id="classic">
+          <img src="./images/classic-burger.png" alt="Classic Burger">
+          <h3>Classic Burger</h3>
+          <p>Juicy beef burger with cheese and fresh vegetables.</p>
+          <span class="price"> 180 EGP</span>
+          <button class="btn primary menu-order-btn" type="button" data-order-type="burger" data-order-id="classic">Order Now</button>
+        </div>
+
+        <div class="menu-card" data-item-type="burger" data-item-id="double">
+          <img src="./images/double-burger.png" alt="Double Burger">
+          <h3>Double Burger</h3>
+          <p>Double beef patties with melted cheddar cheese.</p>
+          <span class="price">260 EGP</span>
+          <button class="btn primary menu-order-btn" type="button" data-order-type="burger" data-order-id="double">Order Now</button>
+        </div>
+
+        <div class="menu-card" data-item-type="burger" data-item-id="chicken">
+          <img src="./images/chicken-burger.png" alt="Chicken Burger">
+          <h3>Chicken Burger</h3>
+          <p>Crispy chicken fillet with signature sauce.</p>
+          <span class="price">190 EGP</span>
+          <button class="btn primary menu-order-btn" type="button" data-order-type="burger" data-order-id="chicken">Order Now</button>
+        </div>
+<div class="menu-card" data-item-type="side" data-item-id="loaded-fries">
+  <img src="./images/Cheese-Fries.png" alt="Loaded Cheese Fries">
+  <h3>Loaded Cheese Fries</h3>
+  <p>Crispy fries loaded with melted cheddar cheese, bacon and jalapenos.</p>
+  <span class="price"> 95 EGP</span>
+  <button class="btn primary menu-order-btn" type="button" data-order-type="side" data-order-id="loaded-fries">Order Now</button>
+</div>
+
+        <div class="menu-card" data-item-type="drink" data-item-id="cola">
+          <img src="./images/drink.png" alt="Soft Drink">
+          <h3>Soft Drink</h3>
+          <p>Refreshing cold drink to complete your meal.</p>
+          <span class="price">35 EGP</span>
+          <button class="btn primary menu-order-btn" type="button" data-order-type="drink" data-order-id="cola">Order Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="meal-builder" id="builder">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Build Your Meal</span>
+        <h2>Create your perfect combo</h2>
+        <p>Create your perfect combo and see the price update instantly.</p>
+      </div>
+
+      <div class="builder-layout">
+        <form class="builder-panel" id="mealBuilderForm">
+          <fieldset class="builder-step">
+            <legend>Step 1: Choose Your Burger</legend>
+            <div class="burger-options" id="burgerOptions"></div>
+            <p class="builder-validation" id="builderValidation" aria-live="polite"></p>
+          </fieldset>
+
+          <fieldset class="builder-step">
+            <legend>Step 2: Customize It</legend>
+            <div class="option-grid" id="extrasOptions"></div>
+          </fieldset>
+
+          <fieldset class="builder-step">
+            <legend>Step 3: Choose Your Side</legend>
+            <div class="option-grid compact" id="sideOptions"></div>
+          </fieldset>
+
+          <fieldset class="builder-step">
+            <legend>Step 4: Choose Your Drink</legend>
+            <div class="option-grid compact" id="drinkOptions"></div>
+          </fieldset>
+
+          <fieldset class="builder-step">
+            <legend>Step 5: Quantity</legend>
+            <div class="quantity-selector">
+              <button type="button" id="decreaseQty" aria-label="Decrease quantity">-</button>
+              <span id="mealQuantity">1</span>
+              <button type="button" id="increaseQty" aria-label="Increase quantity">+</button>
+            </div>
+          </fieldset>
+        </form>
+
+        <aside class="order-summary" aria-live="polite">
+          <span class="section-tag">Live Order Summary</span>
+          <h3 id="summaryBurger">Choose a burger</h3>
+          <ul id="summaryList"></ul>
+          <div class="summary-price-row">
+            <span>Unit Price</span>
+            <strong id="summaryUnitPrice">0 EGP</strong>
+          </div>
+          <div class="summary-total-row">
+            <span>Total Price</span>
+            <strong id="summaryTotalPrice">0 EGP</strong>
+          </div>
+          <button class="btn primary whatsapp-order-btn" id="whatsappOrderBtn" type="button">Order on WhatsApp</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Testimonials</span>
+        <h2>What Our Customers Say</h2>
+        <p>Real feedback from burger lovers.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>One of the best burgers I've ever had. Fresh ingredients and amazing taste.</p>
+          <h4>Ahmed Hassan</h4>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>Fast delivery, great packaging and the fries were perfectly crispy.</p>
+          <h4>Sara Ali</h4>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>The double burger is incredible. Definitely ordering again.</p>
+          <h4>Mohamed Khaled</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="container contact-box">
+      <div class="contact-content">
+        <span class="section-tag">Contact Us</span>
+        <h2>Ready to order your favorite burger?</h2>
+
+        <p>
+          Contact us directly on WhatsApp and enjoy premium burgers delivered fresh and hot.
+        </p>
+
+        <div class="contact-info">
+          <p>Cairo, Egypt</p>
+          <p>12 PM - 12 AM</p>
+          <p>+20 122 531 3341</p>
+        </div>
+
+        <div class="contact-action">
+          <a href="https://wa.me/201225313341" target="_blank" class="btn primary">
+            Order on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+     <footer class="footer">
+
+  <div class="container footer-content">
+
+    <div class="footer-logo">
+      <h3>Burger<span>Lab</span></h3>
+      <p>Crafted for burger lovers.</p>
+<p class="agency-credit">
+  Website by Manar Digital Agency
+</p>
+    </div>
+
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 Burger Lab. All Rights Reserved.</p>
+  </div>
+
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
